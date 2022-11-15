@@ -1,6 +1,6 @@
 Using Pickle
 
-## rb mode -- The first example will open the file in rb mode (reading only). If the file name does not exist it will throw a FileNotFoundError. If you read from a file which is empty (p.load(f)) it will throw a EOFError. You need to make sure the file has content or else handle the error.
+## rb mode ## -- The first example will open the file in rb mode (reading only). If the file name does not exist it will throw a FileNotFoundError. If you read from a file which is empty (p.load(f)) it will throw a EOFError. You need to make sure the file has content or else handle the error.
 
 
 Example 1.
