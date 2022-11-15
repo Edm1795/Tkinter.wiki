@@ -16,7 +16,7 @@ wb mode -- WB mode will write to a file and will also create the file if it does
 
 Example 2.
 ```
-with open('config.txt', 'rb') as f: # rb mode only reads files which must already exist in the directory
+with open('config.txt', 'wb') as f: # wb mode can write to a file and will create the file if non pre-exists
             try:
                 self.speedometerDict=p.load(f)
             except:
