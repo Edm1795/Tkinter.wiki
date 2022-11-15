@@ -1,4 +1,4 @@
-```with open('config.txt', 'rb') as f:
+```        with open('config.txt', 'rb') as f:
             try:
                 self.speedometerDict=p.load(f)
             except:
