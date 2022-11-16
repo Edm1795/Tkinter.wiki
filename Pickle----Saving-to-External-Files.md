@@ -25,3 +25,12 @@ with open('config.txt', 'wb') as f: # wb mode can write to a file and will creat
                 self.speedometerDict={}
             print('The speedometer dictionary has been loaded from the config file')
 ```
+
+Reading: You can not run a read function (p.load) in write mode, wb. This will throw a Unsupported function error of Read.
+
+Example 3.
+```
+with open('testFile2.txt', 'wb') as f2:  # wb mode can write to a file and will create the file if non pre-exists
+   dict = p.load(f2)
+   print('testFile2 loaded')
+```
