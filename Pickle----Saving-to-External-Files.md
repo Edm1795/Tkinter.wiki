@@ -34,3 +34,13 @@ with open('testFile2.txt', 'wb') as f2:  # wb mode can write to a file and will 
    dict = p.load(f2)
    print('testFile2 loaded')
 ```
+
+
+Example 4
+```
+with open('testFile.txt', 'rb') as f:
+    if len(cardsDict) != 0:
+        cardsDict = p.load(f)
+    else:
+        print('the dictionary is empty')
+```
