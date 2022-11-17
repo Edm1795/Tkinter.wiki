@@ -2,7 +2,7 @@
 dict1={'key':2}
 
 
-with open('testFile3.txt', 'w') as f2:  # open to write and then write data
+with open('testFile3.txt', 'w') as f2:  # open to write and then write data; w-mode will clear all previous content before writing to the file
    f2.writelines(dict1)
    print('testFile2 loaded')
    f2.close()
