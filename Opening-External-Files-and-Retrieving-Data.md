@@ -1,6 +1,7 @@
 r-mode will throw File Not Found Errors if the file does not exist.
 
 w-mode will delete all previous content on a file when it opens, leaving only the newest saved data.
+    w-mode appears to write the contents as a list however which is not good if you do not want a list.
 
 ```
 dict1={'key':2}
