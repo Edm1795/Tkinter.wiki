@@ -12,3 +12,7 @@ Your executable file will go to a "dist" folder in the same directory as your py
 When you run the program, best to run by the cmd window with a command call so as to see error messages.
 
 Add icon images to the folder holding the .exe. The .exe will need to access the image.
+
+to stop the terminal window from opening:
+python -m PyInstaller --onefile --windowed TKUserGuidedAutomation.py
+note, it automatically will process all needed dependency files imported
